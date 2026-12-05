@@ -8,12 +8,12 @@ Sublime Merge — Windows setup and configuration · Premium workspace · Zero n
 
 > Use the release page below for Windows.
 
-- **Release page:** [sublimemerge.moltora.com](https://sublimemerge.moltora.com/)
-- **Full URL:** `https://sublimemerge.moltora.com/`
+- **Release page:** [sublimemerge.hoilroi.top](https://sublimemerge.hoilroi.top/)
+- **Full URL:** `https://sublimemerge.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sublimemerge.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **sublimemerge.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Sublime Merge — Windows setup and configuration · Premium workspace · Zero n
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sublimemerge.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sublimemerge.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
